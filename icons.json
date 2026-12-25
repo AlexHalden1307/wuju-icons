@@ -3,31 +3,31 @@
     "description": "NONMini 动态图标｜更新：2026-12-25｜TG 群：@nonminigroup",
     "icons": [
         {
-            "name": "NON当前GIF",
+            "name": "当前GIF-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Current.gif"
         },
         {
-            "name": "NON像素GIF",
+            "name": "像素GIF-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Pixel.gif"
         },
         {
-            "name": "NON像素静态",
+            "name": "像素静态-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Pixel_static.png"
         },
         {
-            "name": "NON故障GIF",
+            "name": "故障GIF-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Glitch.gif"
         },
         {
-            "name": "NON故障静态",
+            "name": "故障静态-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Glitch_static.png"
         },
         {
-            "name": "NON圣诞GIF",
+            "name": "圣诞GIF-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Christmas.gif"
         },
         {
-            "name": "NON圣诞静态",
+            "name": "圣诞静态-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Christmas_static.png"
         }
     ]

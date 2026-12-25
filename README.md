@@ -20,10 +20,10 @@ https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons.json
 
 | 名称 | 说明 |
 |---|---|
-| NON当前GIF | 当期节日动态图标（固定链接，节日时更换内容） |
-| NON像素GIF / NON像素静态 | 像素游戏风（动态 GIF / 静态版） |
-| NON故障GIF / NON故障静态 | 故障风（动态 GIF / 静态版） |
-| NON圣诞GIF / NON圣诞静态 | 圣诞限定梵高版飘雪（动态 GIF / 静态版） |
+| 当前GIF-NON | 当期节日动态图标（固定链接，节日时更换内容） |
+| 像素GIF-NON / 像素静态-NON | 像素游戏风（动态 GIF / 静态版） |
+| 故障GIF-NON / 故障静态-NON | 故障风（动态 GIF / 静态版） |
+| 圣诞GIF-NON / 圣诞静态-NON | 圣诞限定梵高版飘雪（动态 GIF / 静态版） |
 
 ## 说明
 
