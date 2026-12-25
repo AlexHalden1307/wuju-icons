@@ -20,8 +20,9 @@ https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons.json
 
 | 名称 | 说明 |
 |---|---|
-| NONMini_Pixel | 像素游戏风动态图标（动态 GIF / 静态版） |
-| NONMini_Glitch | 故障风动态图标（动态 GIF / 静态版） |
+| NON像素GIF / NON像素静态 | 像素游戏风（动态 GIF / 静态版） |
+| NON故障GIF / NON故障静态 | 故障风（动态 GIF / 静态版） |
+| NON圣诞GIF / NON圣诞静态 | 圣诞限定梵高版飘雪（动态 GIF / 静态版） |
 
 ## 说明
 
