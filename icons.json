@@ -69,6 +69,18 @@
         {
             "name": "灵动GIF-Saodu",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Saodu_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Aurora",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Aurora_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Bibi",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Bibi_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Hohai",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Hohai_ai.gif"
         }
     ]
 }
