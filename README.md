@@ -11,8 +11,6 @@ https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons.json
 ```
 
 - SenPlayer：长按 Emby 服务器 → 修改图标 → 右上角 + → 粘贴链接
-- Fileball：长按 Emby 服 → 图标 → 图标库 → 右上角 + → 粘贴链接
-- Forward：图标库入口粘贴链接
 
 更新后需在图标库里刷新才能看到新图标。
 
