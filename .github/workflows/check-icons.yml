@@ -1,0 +1,21 @@
+name: Check icon size
+on:
+  pull_request:
+    paths:
+      - 'icons/**'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if any icon exceeds 1 MB
+        run: |
+          fail=0
+          for f in icons/*; do
+            size=$(stat -c%s "$f")
+            if [ "$size" -gt 1048576 ]; then
+              echo "::error file=$f::$f is $size bytes, exceeds 1 MB limit"
+              fail=1
+            fi
+          done
+          exit $fail
