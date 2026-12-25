@@ -1,2 +1,29 @@
-# wuju-icons
-无拘图标库 — Emby 动态图标库
+# 无拘图标库
+
+Emby 动态图标库，现阶段收录 NONMini 自家动态图标，后续扩充。
+
+## 导入
+
+复制下面的链接，在播放器的图标库里添加：
+
+```
+https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons.json
+```
+
+- SenPlayer：长按 Emby 服务器 → 修改图标 → 右上角 + → 粘贴链接
+- Fileball：长按 Emby 服 → 图标 → 图标库 → 右上角 + → 粘贴链接
+- Forward：图标库入口粘贴链接
+
+更新后需在图标库里刷新才能看到新图标。
+
+## 当前图标
+
+| 名称 | 说明 |
+|---|---|
+| NONMini_Pixel | 像素游戏风动态图标（GIF / WebP / 静态版） |
+| NONMini_Glitch | 故障风动态图标（GIF / WebP / 静态版） |
+
+## 说明
+
+- 图标第一帧均为完整 logo，不支持动画的客户端会显示静态图。
+- TG 群：@nonminigroup
