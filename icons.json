@@ -3,27 +3,27 @@
     "description": "NONMini 动态图标｜更新：2026-12-25｜TG 群：@nonminigroup",
     "icons": [
         {
-            "name": "NONMini_Pixel_GIF",
+            "name": "像素GIF",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Pixel.gif"
         },
         {
-            "name": "NONMini_Pixel_WebP",
+            "name": "像素WebP",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Pixel.webp"
         },
         {
-            "name": "NONMini_Pixel_Static",
+            "name": "像素静态",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Pixel_static.png"
         },
         {
-            "name": "NONMini_Glitch_GIF",
+            "name": "故障GIF",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Glitch.gif"
         },
         {
-            "name": "NONMini_Glitch_WebP",
+            "name": "故障WebP",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Glitch.webp"
         },
         {
-            "name": "NONMini_Glitch_Static",
+            "name": "故障静态",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Glitch_static.png"
         }
     ]
