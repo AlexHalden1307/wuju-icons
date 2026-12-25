@@ -20,10 +20,11 @@ https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons.json
 
 | 名称 | 说明 |
 |---|---|
-| NONMini_Pixel | 像素游戏风动态图标（GIF / WebP / 静态版） |
-| NONMini_Glitch | 故障风动态图标（GIF / WebP / 静态版） |
+| NONMini_Pixel | 像素游戏风动态图标（动态 GIF / 静态版） |
+| NONMini_Glitch | 故障风动态图标（动态 GIF / 静态版） |
 
 ## 说明
 
 - 图标第一帧均为完整 logo，不支持动画的客户端会显示静态图。
+- 2026-12-25 SenPlayer 实测：GIF 动态版可正常播放动画，WebP 版只显示第一帧，已移除。
 - TG 群：@nonminigroup
