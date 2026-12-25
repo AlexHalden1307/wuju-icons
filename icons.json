@@ -45,6 +45,30 @@
         {
             "name": "non04-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/non04.png"
+        },
+        {
+            "name": "灵动GIF-Nanflix",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Nanflix_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Nebula",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Nebula_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Pilipili",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Pilipili_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Polo",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Polo_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Peach",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Peach_ai.gif"
+        },
+        {
+            "name": "灵动GIF-Saodu",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Saodu_ai.gif"
         }
     ]
 }
