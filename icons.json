@@ -29,6 +29,14 @@
         {
             "name": "圣诞静态-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Christmas_static.png"
+        },
+        {
+            "name": "edge01",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/edge01.gif"
+        },
+        {
+            "name": "nyamedia01",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/nyamedia01.gif"
         }
     ]
 }
