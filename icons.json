@@ -109,6 +109,14 @@
         {
             "name": "摘帽GIF-银河列车",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/Ginga_hat.gif"
+        },
+        {
+            "name": "edge01-edge",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/edge01.gif"
+        },
+        {
+            "name": "nyamedia01-nyamedia",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/nyamedia01.gif"
         }
     ]
 }
