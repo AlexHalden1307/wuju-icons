@@ -117,6 +117,14 @@
         {
             "name": "nyamedia01-nyamedia",
             "url": "https://icons.nonx.eu.cc/icons/nyamedia01.gif"
+        },
+        {
+            "name": "元旦GIF-NON",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear.gif"
+        },
+        {
+            "name": "元旦静态-NON",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_static.png"
         }
     ]
 }
