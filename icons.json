@@ -3,8 +3,8 @@
     "description": "NONMini 动态图标｜更新：2026-12-25｜TG 群：@nonminigroup",
     "icons": [
         {
-            "name": "NON-当前GIF",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_Current.gif"
+            "name": "NON-non04",
+            "url": "https://icons.nonx.eu.cc/icons/non04.png"
         },
         {
             "name": "NON-像素GIF",
@@ -15,12 +15,12 @@
             "url": "https://icons.nonx.eu.cc/icons/NONMini_Pixel_static.png"
         },
         {
-            "name": "NON-故障GIF",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_Glitch.gif"
+            "name": "NON-元旦GIF",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sq.gif"
         },
         {
-            "name": "NON-故障静态",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_Glitch_static.png"
+            "name": "NON-元旦静态",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_static.png"
         },
         {
             "name": "NON-圣诞GIF",
@@ -29,6 +29,66 @@
         {
             "name": "NON-圣诞静态",
             "url": "https://icons.nonx.eu.cc/icons/NONMini_Christmas_static.png"
+        },
+        {
+            "name": "NON-当前GIF",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_Current.gif"
+        },
+        {
+            "name": "NON-故障GIF",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_Glitch.gif"
+        },
+        {
+            "name": "NON-故障静态",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_Glitch_static.png"
+        },
+        {
+            "name": "NON-星尘GIF",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sparkle.gif"
+        },
+        {
+            "name": "1111-牌子GIF",
+            "url": "https://icons.nonx.eu.cc/icons/1111_loser2.gif"
+        },
+        {
+            "name": "Aurora-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Aurora_ai3.gif"
+        },
+        {
+            "name": "Bibi-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Bibi_ai3.gif"
+        },
+        {
+            "name": "edge-edge01",
+            "url": "https://icons.nonx.eu.cc/icons/edge01.gif"
+        },
+        {
+            "name": "Emos-小兔GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Emos_rabbit.gif"
+        },
+        {
+            "name": "Ginibond-猪猪GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Ginibond_pig.gif"
+        },
+        {
+            "name": "Hohai-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Hohai_ai3.gif"
+        },
+        {
+            "name": "MontaHD-翻牌GIF",
+            "url": "https://icons.nonx.eu.cc/icons/MontaHD_flip.gif"
+        },
+        {
+            "name": "Nanflix-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Nanflix_ai3.gif"
+        },
+        {
+            "name": "Nebula-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Nebula_ai4.gif"
+        },
+        {
+            "name": "nyamedia-nyamedia01",
+            "url": "https://icons.nonx.eu.cc/icons/nyamedia01.gif"
         },
         {
             "name": "OK-ok02",
@@ -43,16 +103,8 @@
             "url": "https://icons.nonx.eu.cc/icons/ok06_slow70.gif"
         },
         {
-            "name": "NON-non04",
-            "url": "https://icons.nonx.eu.cc/icons/non04.png"
-        },
-        {
-            "name": "Nanflix-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Nanflix_ai3.gif"
-        },
-        {
-            "name": "Nebula-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Nebula_ai4.gif"
+            "name": "Peach-灵动GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Peach_ai3.gif"
         },
         {
             "name": "Pilipili-灵动GIF",
@@ -63,120 +115,28 @@
             "url": "https://icons.nonx.eu.cc/icons/Polo_ai3.gif"
         },
         {
-            "name": "Peach-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Peach_ai3.gif"
-        },
-        {
             "name": "Saodu-灵动GIF",
             "url": "https://icons.nonx.eu.cc/icons/Saodu_ai3.gif"
-        },
-        {
-            "name": "Aurora-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Aurora_ai3.gif"
-        },
-        {
-            "name": "Bibi-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Bibi_ai3.gif"
-        },
-        {
-            "name": "Hohai-灵动GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Hohai_ai3.gif"
-        },
-        {
-            "name": "Emos-小兔GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Emos_rabbit.gif"
-        },
-        {
-            "name": "Ginibond-猪猪GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Ginibond_pig.gif"
-        },
-        {
-            "name": "彩虹-奔跑GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Caihong_run.gif"
-        },
-        {
-            "name": "茶百道-眨眼GIF",
-            "url": "https://icons.nonx.eu.cc/icons/ChaPandao_blink.gif"
-        },
-        {
-            "name": "略略略-lll04",
-            "url": "https://icons.nonx.eu.cc/icons/lll04.gif"
-        },
-        {
-            "name": "略略略-lll05",
-            "url": "https://icons.nonx.eu.cc/icons/lll05.gif"
-        },
-        {
-            "name": "银河列车-摘帽GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Ginga_hat.gif"
-        },
-        {
-            "name": "edge-edge01",
-            "url": "https://icons.nonx.eu.cc/icons/edge01.gif"
-        },
-        {
-            "name": "nyamedia-nyamedia01",
-            "url": "https://icons.nonx.eu.cc/icons/nyamedia01.gif"
-        },
-        {
-            "name": "NON-元旦静态",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_static.png"
-        },
-        {
-            "name": "NON-星尘GIF",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sparkle.gif"
-        },
-        {
-            "name": "乐蛙-青蛙GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Lewa_frog.gif"
-        },
-        {
-            "name": "猫窝-眨眼GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Mwyy_wink_sq.gif"
         },
         {
             "name": "SaturDay.Lite-边牧GIF",
             "url": "https://icons.nonx.eu.cc/icons/SaturDay_dog_sq.gif"
         },
         {
-            "name": "NON-元旦GIF",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sq.gif"
+            "name": "临境-小王子2GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Liminal_prince2.gif"
         },
         {
-            "name": "星影-月球GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Xingying_moon_288.gif"
+            "name": "临境-小王子GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Liminal_prince.gif"
         },
         {
-            "name": "星影-月球2GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Xingying_moon2.gif"
-        },
-        {
-            "name": "周三晚-起不来GIF",
-            "url": "https://icons.nonx.eu.cc/icons/ZhouSanWan_sleep.gif"
-        },
-        {
-            "name": "1111-牌子GIF",
-            "url": "https://icons.nonx.eu.cc/icons/1111_loser2.gif"
-        },
-        {
-            "name": "宸澄-cc01",
-            "url": "https://icons.nonx.eu.cc/icons/cc01.gif"
-        },
-        {
-            "name": "宸宇-cy02",
-            "url": "https://icons.nonx.eu.cc/icons/cy02.gif"
+            "name": "乐蛙-青蛙GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Lewa_frog.gif"
         },
         {
             "name": "乐观-lg03",
             "url": "https://icons.nonx.eu.cc/icons/lg03.gif"
-        },
-        {
-            "name": "略略略-lll06",
-            "url": "https://icons.nonx.eu.cc/icons/lll06.gif"
-        },
-        {
-            "name": "略略略-lll07",
-            "url": "https://icons.nonx.eu.cc/icons/lll07.gif"
         },
         {
             "name": "予初-yc01",
@@ -187,28 +147,68 @@
             "url": "https://icons.nonx.eu.cc/icons/yc02.gif"
         },
         {
-            "name": "星幕-xingmu02",
-            "url": "https://icons.nonx.eu.cc/icons/xingmu02.gif"
-        },
-        {
             "name": "光影-流光GIF",
             "url": "https://icons.nonx.eu.cc/icons/GuangYing_e.gif"
         },
         {
-            "name": "临境-小王子GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Liminal_prince.gif"
+            "name": "周三晚-起不来GIF",
+            "url": "https://icons.nonx.eu.cc/icons/ZhouSanWan_sleep.gif"
         },
         {
-            "name": "临境-小王子2GIF",
-            "url": "https://icons.nonx.eu.cc/icons/Liminal_prince2.gif"
+            "name": "宸宇-cy02",
+            "url": "https://icons.nonx.eu.cc/icons/cy02.gif"
         },
         {
-            "name": "MontaHD-翻牌GIF",
-            "url": "https://icons.nonx.eu.cc/icons/MontaHD_flip.gif"
+            "name": "宸澄-cc01",
+            "url": "https://icons.nonx.eu.cc/icons/cc01.gif"
+        },
+        {
+            "name": "彩虹-奔跑GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Caihong_run.gif"
+        },
+        {
+            "name": "星幕-xingmu02",
+            "url": "https://icons.nonx.eu.cc/icons/xingmu02.gif"
+        },
+        {
+            "name": "星影-月球2GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Xingying_moon2.gif"
+        },
+        {
+            "name": "星影-月球GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Xingying_moon_288.gif"
+        },
+        {
+            "name": "猫窝-眨眼GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Mwyy_wink_sq.gif"
+        },
+        {
+            "name": "略略略-lll04",
+            "url": "https://icons.nonx.eu.cc/icons/lll04.gif"
+        },
+        {
+            "name": "略略略-lll05",
+            "url": "https://icons.nonx.eu.cc/icons/lll05.gif"
+        },
+        {
+            "name": "略略略-lll06",
+            "url": "https://icons.nonx.eu.cc/icons/lll06.gif"
+        },
+        {
+            "name": "略略略-lll07",
+            "url": "https://icons.nonx.eu.cc/icons/lll07.gif"
         },
         {
             "name": "稳健-天平GIF",
             "url": "https://icons.nonx.eu.cc/icons/Wenjian_scale.gif"
+        },
+        {
+            "name": "茶百道-眨眼GIF",
+            "url": "https://icons.nonx.eu.cc/icons/ChaPandao_blink.gif"
+        },
+        {
+            "name": "银河列车-摘帽GIF",
+            "url": "https://icons.nonx.eu.cc/icons/Ginga_hat.gif"
         }
     ]
 }
