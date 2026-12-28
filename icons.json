@@ -3,6 +3,46 @@
     "description": "NONMini 动态图标｜更新：2026-12-25｜TG 群：@nonminigroup",
     "icons": [
         {
+            "name": "1111-动态",
+            "url": "https://icons.nonx.eu.cc/icons/1111_loser2.gif"
+        },
+        {
+            "name": "Aurora-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Aurora_ai3.gif"
+        },
+        {
+            "name": "Bibi-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Bibi_ai3.gif"
+        },
+        {
+            "name": "edge-动态",
+            "url": "https://icons.nonx.eu.cc/icons/edge01.gif"
+        },
+        {
+            "name": "Emos-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Emos_rabbit.gif"
+        },
+        {
+            "name": "Ginibond-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Ginibond_pig.gif"
+        },
+        {
+            "name": "Hohai-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Hohai_ai3.gif"
+        },
+        {
+            "name": "MontaHD-动态",
+            "url": "https://icons.nonx.eu.cc/icons/MontaHD_flip.gif"
+        },
+        {
+            "name": "Nanflix-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Nanflix_ai3.gif"
+        },
+        {
+            "name": "Nebula-动态",
+            "url": "https://icons.nonx.eu.cc/icons/Nebula_ai4.gif"
+        },
+        {
             "name": "NON-动态1",
             "url": "https://icons.nonx.eu.cc/icons/NONMini_Pixel.gif"
         },
@@ -45,46 +85,6 @@
         {
             "name": "NON-静态5",
             "url": "https://icons.nonx.eu.cc/icons/non04.png"
-        },
-        {
-            "name": "1111-动态",
-            "url": "https://icons.nonx.eu.cc/icons/1111_loser2.gif"
-        },
-        {
-            "name": "Aurora-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Aurora_ai3.gif"
-        },
-        {
-            "name": "Bibi-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Bibi_ai3.gif"
-        },
-        {
-            "name": "edge-动态",
-            "url": "https://icons.nonx.eu.cc/icons/edge01.gif"
-        },
-        {
-            "name": "Emos-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Emos_rabbit.gif"
-        },
-        {
-            "name": "Ginibond-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Ginibond_pig.gif"
-        },
-        {
-            "name": "Hohai-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Hohai_ai3.gif"
-        },
-        {
-            "name": "MontaHD-动态",
-            "url": "https://icons.nonx.eu.cc/icons/MontaHD_flip.gif"
-        },
-        {
-            "name": "Nanflix-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Nanflix_ai3.gif"
-        },
-        {
-            "name": "Nebula-动态",
-            "url": "https://icons.nonx.eu.cc/icons/Nebula_ai4.gif"
         },
         {
             "name": "nyamedia-动态",
