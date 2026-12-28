@@ -67,20 +67,20 @@
             "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sq_192.gif"
         },
         {
-            "name": "NON-动态3",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_Christmas.gif"
-        },
-        {
-            "name": "NON-动态4",
-            "url": "https://icons.nonx.eu.cc/icons/NONMini_Current.gif"
-        },
-        {
             "name": "NON-动态5",
             "url": "https://icons.nonx.eu.cc/icons/NONMini_Glitch.gif"
         },
         {
             "name": "NON-动态6",
             "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sparkle_192.gif"
+        },
+        {
+            "name": "NON-当前动态",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_Current.gif"
+        },
+        {
+            "name": "NON-节日动态",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_Christmas.gif"
         },
         {
             "name": "nyamedia-动态",
