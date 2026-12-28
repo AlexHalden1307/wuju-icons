@@ -29,6 +29,42 @@
         {
             "name": "圣诞静态-NON",
             "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/NONMini_Christmas_static.png"
+        },
+        {
+            "name": "cc01",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/cc01.gif"
+        },
+        {
+            "name": "cy02",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/cy02.gif"
+        },
+        {
+            "name": "lg03",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/lg03.gif"
+        },
+        {
+            "name": "lll06",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/lll06.gif"
+        },
+        {
+            "name": "lll07",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/lll07.gif"
+        },
+        {
+            "name": "yc01",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/yc01.png"
+        },
+        {
+            "name": "yc02",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/yc02.gif"
+        },
+        {
+            "name": "zzm02",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/zzm02.gif"
+        },
+        {
+            "name": "xingmu02",
+            "url": "https://raw.githubusercontent.com/AlexHalden1307/wuju-icons/main/icons/xingmu02.gif"
         }
     ]
 }
