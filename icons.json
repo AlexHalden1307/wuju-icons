@@ -125,6 +125,10 @@
         {
             "name": "元旦静态-NON",
             "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_static.png"
+        },
+        {
+            "name": "星尘GIF-NON",
+            "url": "https://icons.nonx.eu.cc/icons/NONMini_NewYear_sparkle.gif"
         }
     ]
 }
